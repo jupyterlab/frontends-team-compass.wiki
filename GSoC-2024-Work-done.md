@@ -1,1 +1,0 @@
-This page gather the report for GSoC 2024 projects.
