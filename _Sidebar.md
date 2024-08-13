@@ -3,3 +3,4 @@
   - [Project Idea List](GSoC-2024-%E2%80%90-Project-Idea-List)
   - Work Submissions
     - [Improve User Experience Using Jupyter Toolkit](GSoC-2024-Submission-%E2%80%90-Improve-User-Experience-Using-Jupyter-Toolkit)
+    - [Swiss-Army-Knife-Builder-CLI](GSoC-2024-Submission-‐-Swiss-Army-Knife-Builder-CLI)
