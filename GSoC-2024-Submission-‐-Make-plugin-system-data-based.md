@@ -13,9 +13,9 @@ The goal of this project was to “Make plugin system data based”. Instead of 
 I worked on integrating some entry points(defined in package.json of each extension). A Plugin Registry was required to handle async loading of plugins. Interface of the activate function was changed to return a promise that would resolve once the assets for that plugin are loaded though dynamic imports. 
 
 Implemented handling for following entrypoints.
-Document Widget factory
-Command Widget Factory
-Extension Panel
+1. Document Widget factory
+1. Command Widget Factory
+1. Extension Panel
 
 Modified code for csvviewer-extension, extensionmanager-extension by adding entrypoint data in respective package.json.
 
@@ -28,6 +28,8 @@ Fix ui issue when rendering side panel dynamically. Extension manager is not fix
 ## Merge or upstream work
 
 All the work is done on a separated branch([poc/plugin-data-based](https://github.com/jupyterlab/jupyterlab/tree/poc/plugin-data-based)). 
+- Enable entrypoints in juputerlab  
+  https://github.com/jupyterlab/jupyterlab_server/pull/445
 - Enable document widget entrypoint  
   https://github.com/jupyterlab/jupyterlab/pull/16590
 - Enabled command entrypoint  
